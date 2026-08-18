@@ -3,3 +3,4 @@ b=40;
 
 print("Addition :",a+b)
 print("Substraction :",a-b)
+print("Multipliaction :",a*b)
